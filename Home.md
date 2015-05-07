@@ -11,11 +11,8 @@ This project aims at making a fully playable online version of the board game "T
 * [Silex Framework](http://silex.sensiolabs.org/)
 * Twig template engine, which is the default for Silex
 * [Twitter Boostrap] (http://getbootstrap.com/) for the look-and-feel (CSS) and some tools in JavaScript (_e.g. drag-n-drop_)
-* Doctrine ORM on a MySQL database
+* [Doctrine ORM](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/) on a MySQL database
 * Jason Grime's [Simple User](https://github.com/jasongrimes/silex-simpleuser?source=cc) for registration and authorisation
 * [socket.io](https://github.com/Automattic/socket.io) to implement Web Sockets
 
 ## Pages :
-* [Senate proposals](https://github.com/LocoNeko/silex-ROR/wiki/Senate-Proposals)
-* [Web sockets](https://github.com/LocoNeko/silex-ROR/wiki/Web-Sockets)
-* Remember to check : [Issues](https://github.com/LocoNeko/silex-ROR/issues)
