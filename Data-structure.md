@@ -40,7 +40,7 @@ $lastUpdate (datetime)
 $assassinationAttempt (bool , default FALSE)
 $assassinationTarget (bool , default FALSE)
 $treasury (int)
-$isDone (bool , default FALSE)
+$isDone (bool , default FALSE)  
 _**Relations**_    
 $game (MANY-TO-ONE Game, inversedBy parties)  
 $hand (ONE-TO-ONE Deck, mappedBy: inHand)  
