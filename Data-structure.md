@@ -32,18 +32,18 @@ $persuasionTarget  (ONE-TO-ONE Senator , Joined name="persuasionTarget_id", refe
 
 # Party Entity
 $id (int , Generated value , key)  
-$name (string)
-$user_id (int)
-$userName (string)
+$name (string)  
+$user_id (int)  
+$userName (string)  
 $readyToStart (bool , default FALSE)  
 $lastUpdate (datetime)  
-$assassinationAttempt (bool , default FALSE)
-$assassinationTarget (bool , default FALSE)
-$treasury (int)
+$assassinationAttempt (bool , default FALSE)  
+$assassinationTarget (bool , default FALSE)  
+$treasury (int)  
 $isDone (bool , default FALSE)  
 _**Relations**_    
 $game (MANY-TO-ONE Game, inversedBy parties)  
 $hand (ONE-TO-ONE Deck, mappedBy: inHand)  
 $senators (ONE-TO-ONE Deck, mappedBy: inParty)  
 $leader (ONE-TO-ONE Senator, mappedBy: leaderOf , default NULL)  
-$messages (MANY-TO-MANY Message , mappedBy: recipients
+$messages (MANY-TO-MANY Message , mappedBy: recipients  
