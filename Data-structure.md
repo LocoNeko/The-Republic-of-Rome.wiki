@@ -1,0 +1,31 @@
+# Game Entity
+
+$id (int , Generated value , key)  
+$name (string)      
+$turn (int , default 0)  
+$phase (string , default 'Setup')  
+$subPhase (string , default 'PickLeaders')  
+$censorIsDone (bool , default FALSE)  
+$senateAdjourned (bool , default FALSE)  
+$scenario (string)  
+$variants (array)  
+$eventTable (array)  
+$events (array)  
+$appealTable (array)  
+$landBillsTable (array)  
+$unrest (int)  
+$treasury (int)  
+$initiative (int)  
+## Time-related  
+$created (datetime)  
+$timezone (string)  
+$localised (bool , default FALSE)  
+## Relations  
+$parties (ONE-TO-MANY Party, mappedBy game)  
+$decks (ONE-TO-MANY Deck , mappedBy game)  
+$legions (ONE-TO-MANY Legion , mappedBy game)  
+$fleets (ONE-TO-MANY Fleet , mappedBy game)  
+$messages (ONE-TO-MANY Message , mappedBy game)  
+[FORUM-RELATED]  
+$currentBidder (ONE-TO-ONE Party)  
+$persuasionTarget  (ONE-TO-ONE Senator , Joined name="persuasionTarget_id", referencedColumnName="internalId" , nullable)
