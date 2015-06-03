@@ -26,9 +26,8 @@ $decks (ONE-TO-MANY Deck , mappedBy game)
 $legions (ONE-TO-MANY Legion , mappedBy game)  
 $fleets (ONE-TO-MANY Fleet , mappedBy game)  
 $messages (ONE-TO-MANY Message , mappedBy game)  
-_**[FORUM-RELATED]**_    
 $currentBidder (ONE-TO-ONE Party)  
-$persuasionTarget  (ONE-TO-ONE Senator , Joined name="persuasionTarget_id", referencedColumnName="internalId" , nullable)
+$persuasionTarget  (ONE-TO-ONE Senator , Joined name="persuasionTarget_id", referencedColumnName="internalId" , nullable)  
 
 # Party Entity
 $id (int , Generated value , key)  
