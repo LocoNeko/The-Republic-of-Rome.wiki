@@ -48,6 +48,16 @@ $senators (ONE-TO-ONE Deck, mappedBy: inParty)
 $leader (ONE-TO-ONE Senator, mappedBy: leaderOf , default NULL)  
 $messages (MANY-TO-MANY Message , mappedBy: recipients  
 
+# Deck Entity  
+$id (int , Generated value , key)  
+$name (string)  
+_**Relations**_    
+$cards (ONE-TO-MANY Card, mappedBy: deck)  
+$game (MANY-TO-ONE Game, inversedBy: decks)  
+$controlled_by (ONE-TO-ONE Card, mappedBy: cards_controlled)  
+$inParty (ONE-TO-ONE Party, inversedBy: senators)  
+$inHand (ONE-TO-ONE Party, inversedBy: hand)  
+
 # Card Entity  
 $internalId (int , Generated value , key) : This is the unique db id  
 $id (int) : This is the card id as actually written on the card, not the unique db id  
