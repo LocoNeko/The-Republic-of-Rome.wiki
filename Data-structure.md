@@ -16,7 +16,6 @@ $landBillsTable (array)
 $unrest (int)  
 $treasury (int)  
 $initiative (int)  
-**_Time-related_**    
 $created (datetime)  
 $timezone (string)  
 $localised (bool , default FALSE)  
