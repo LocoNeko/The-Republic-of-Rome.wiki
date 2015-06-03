@@ -42,8 +42,19 @@ $assassinationTarget (bool , default FALSE)
 $treasury (int)  
 $isDone (bool , default FALSE)  
 _**Relations**_    
-$game (MANY-TO-ONE Game, inversedBy parties)  
+$game (MANY-TO-ONE Game, inversedBy: parties)  
 $hand (ONE-TO-ONE Deck, mappedBy: inHand)  
 $senators (ONE-TO-ONE Deck, mappedBy: inParty)  
 $leader (ONE-TO-ONE Senator, mappedBy: leaderOf , default NULL)  
 $messages (MANY-TO-MANY Message , mappedBy: recipients  
+
+# Card Entity  
+$internalId (int , Generated value , key) : This is the unique db id  
+$id (int) : This is the card id as actually written on the card, not the unique db id  
+$preciseType (string)  
+$name (string)      
+_**Relations**_    
+$cards_controlled (ONE-TO-ONE Deck, inversedBy: controlled_by)  
+$deck (MANY-TO-ONE Deck, inversedBy: cards)  
+$withLegions (ONE-TO-MANY Legion , mappedBy: cardLocation)    
+$withFleets (ONE-TO-MANY Fleet , mappedBy: cardLocation)    
