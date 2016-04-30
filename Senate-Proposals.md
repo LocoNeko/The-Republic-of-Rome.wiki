@@ -33,7 +33,7 @@
 
 # Mandatory Proposals
 
-## Consuls.
+## Consuls : content -> vote -> agree
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
 * The pair is always recorded with SenatorIDs sorted alphabetically, in order to identify (1,2) and (2,1) as equal
