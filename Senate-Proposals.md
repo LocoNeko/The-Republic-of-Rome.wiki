@@ -34,7 +34,7 @@
 # Mandatory Proposals
 
 ## Consuls : 
-**Flow** : content -> vote -> agree  
+**Flow** : content -> vote -> agree (consuls agree which consul they are) 
 **4 Parameters** : Senator 1, Senator 2, Rome Consul Senator, Field Consul Senator
 * Propose a pair  
 * The pair is always recorded with SenatorIDs sorted alphabetically, in order to identify (1,2) and (2,1) as equal
@@ -42,6 +42,7 @@
 > **DECISION**: After successful vote, the 2 senators agree between themselves who will be what, or roll dice if they can't agree (This is not a proposal)  
 
 ## Dictator :  
+**Flow** : agree (consuls agree to nominate) -> content -> vote (none if consuls agreed) -> appoint (MoH)  
 **3 Parameters** : Senator, Appointment, MoH
 * First of all, conditions must be fulfilled (3+ active wars OR 1 war of 20+ strength)  
 * Both consuls agree to appoint : This is not a normal proposal, the Appointment flag is set to TRUE  
@@ -52,6 +53,7 @@
 > **DECISION**: After vote, Dictator appoints MoH (This is not a proposal)  
 
 ## Censor :  
+**Flow** : content -> vote (or auto)    
 **1 Parameter** : Senator
 * Must have a prior consul marker  
 * May succeed himself  
@@ -59,6 +61,7 @@
 * Temporarily accessible to all senators if no prior consuls present  
 
 ## Prosecutions :  
+**Flow** : content -> agree (prosecutor) -> vote (+appeal)    
 **5 Parameters** : Accused senator, Reason , Prosecutor, Prosecutor accepts (boolean), Popular appeal (boolean)
 * Censor is president  
 * 2 minor or 1 major  
