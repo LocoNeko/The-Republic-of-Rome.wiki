@@ -138,7 +138,7 @@ Proposals below are optional and can be conducted in any order
 ### Consul for life :
 **1 Parameter** : Senator
 
-### Minor :
+### Deploy :
 > **DECISION**: The commander may refuse to go if the force is inadequate. This decision is made before the vote.
 
 ***
