@@ -5,9 +5,9 @@
 * Censor
 * Prosecutions
 * Governors  
-* Rhodes  
 
 **Other business** (_can be proposed in any order, senate can be adjourned anytime_) :  
+* Rhodes  
 * Concessions
 * Land bills
 * Forces
