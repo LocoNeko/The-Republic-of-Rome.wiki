@@ -10,7 +10,7 @@
 * Rhodes  
 * Concessions
 * Land bills
-* Forces
+* Commander
 * Garrison
 * Deploy
 * Recall
@@ -117,7 +117,7 @@ Proposals below are optional and can be conducted in any order
 
 ### Garrisons :
 
-### Deploy :
+### Commander:
 **5X Parameters** : Commander, Conflict, List of legions, Number of Fleets, Consent
 * Commander : SenatorID of the commander
 * Conflict : The card ID of an Active, Imminent, Unprosecuted or Inactive Conflict
